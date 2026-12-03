@@ -1,5 +1,5 @@
 // Personalize o número abaixo com DDI + DDD + número, somente números.
-const whatsappNumber = "5518991597135";
+const whatsappNumber = "5518991397135";
 const whatsappMessage = "Olá! Gostaria de solicitar um orçamento para limpeza ou manutenção de ar-condicionado.";
 const whatsappLink = document.getElementById("whatsapp-link");
 
