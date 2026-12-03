@@ -1,0 +1,16 @@
+# Site de limpeza e manutenção de ar-condicionado
+
+## Como abrir no VS Code
+1. Extraia o arquivo ZIP para uma pasta do computador.
+2. Abra o Visual Studio Code.
+3. Clique em **Arquivo > Abrir Pasta...** e selecione a pasta `site_ar_condicionado`.
+4. Abra `index.html`.
+5. Para visualizar, clique duas vezes em `index.html` no Explorador de Arquivos ou use a extensão **Live Server** no VS Code.
+
+## Personalizações importantes
+- Em `index.html`, troque “W L Clima Refrigeração” pelo nome da sua empresa.
+- Em `script.js`, altere `whatsappNumber` para seu número com código do Brasil + DDD, apenas números. Exemplo: `5518991234567`.
+- Atualize o texto dos serviços, região atendida e informações de contato conforme sua empresa.
+- A página usa Google Fonts; para carregar essas fontes, precisa de internet.
+
+O site é responsivo e funciona em computador e celular.
